@@ -1,0 +1,10 @@
+nome = str("Hugo")
+idade = int("16")
+altura = float("1.73")
+Maiordeidade = bool(False)
+Menordeidade = bool(True)
+
+print("nome:", nome, end=",")
+print("* idade:", idade, end=",")
+print("*altura", altura, end=",")
+print("*Menordeidade", Menordeidade, end=",")
